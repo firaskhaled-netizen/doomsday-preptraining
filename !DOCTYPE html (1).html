@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AFTERMATH ACADEMY | Prepare For What Comes Next</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Oswald', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            tactical: {
+              bg: '#121412',
+              card: '#1B1E1B',
+              olive: '#2D3428',
+              border: '#343B32',
+              gold: '#D4AF37',
+              amber: '#E5A93C',
+              alert: '#FF5E1A',
+              text: '#F3F2ED',
+              muted: '#9FA49B'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #121412;
+      color: #F3F2ED;
+      background-image: 
+        linear-gradient(to right, rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .hud-corner {
+      position: relative;
+    }
+    .hud-corner::before, .hud-corner::after {
+      content: '';
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border-color: #D4AF37;
+      pointer-events: none;
+    }
+    .hud-corner::before {
+      top: 0; left: 0;
+      border-top: 2px solid #D4AF37;
+      border-left: 2px solid #D4AF37;
+    }
+    .hud-corner::after {
+      bottom: 0; right: 0;
+      border-bottom: 2px solid #D4AF37;
+      border-right: 2px solid #D4AF37;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-tactical-gold selection:text-black">
+
+  <!-- TOP PROMO BANNER -->
+  <div class="bg-tactical-alert text-black font-bold text-xs sm:text-sm py-2.5 px-4 text-center tracking-wider uppercase flex flex-wrap items-center justify-center gap-2">
+    <span>⚠️ LAUNCH PROTOCOL ACTIVE: UP TO 35% OFF ALL TRAINING PACKS — ENDS IN</span>
+    <span id="countdown" class="bg-black text-tactical-alert px-2 py-0.5 rounded font-mono">02D : 14H : 38M : 59S</span>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="sticky top-0 z-40 bg-tactical-bg/95 backdrop-blur border-b border-tactical-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-tactical-olive border border-tactical-gold flex items-center justify-center rounded">
+          <svg class="w-6 h-6 text-tactical-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 11l4 3 4-3M8 15l4 3 4-3"/>
+          </svg>
+        </div>
+        <div>
+          <span class="font-display text-xl sm:text-2xl font-bold tracking-wider text-white block leading-none">AFTERMATH ACADEMY</span>
+          <span class="text-[10px] tracking-[0.22em] text-tactical-gold uppercase block mt-1">Prepare For What Comes Next</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-tactical-muted">
+        <a href="#pillars" class="hover:text-tactical-gold transition">Core Pillars</a>
+        <a href="#packs" class="hover:text-tactical-gold transition">Crisis Packs & Pricing</a>
+        <a href="#checklist" class="hover:text-tactical-gold transition">Free 72H Go-Bag Guide</a>
+      </nav>
+
+      <a href="#packs" class="bg-tactical-gold hover:bg-tactical-amber text-black font-display font-bold uppercase tracking-wider text-sm px-5 py-2.5 rounded transition">
+        Enroll Now
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-b border-tactical-border overflow-hidden">
+    <div class="max-w-5xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tactical-olive/70 border border-tactical-gold/40 text-tactical-gold text-xs font-semibold tracking-widest uppercase mb-6">
+        <span class="w-2 h-2 rounded-full bg-tactical-alert animate-ping"></span>
+        Real-World Crisis Readiness Training
+      </div>
+      <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold uppercase tracking-tight text-white leading-[1.08]">
+        When Civilization Stalls,<br />
+        <span class="text-tactical-gold">Only The Prepared Prevail.</span>
+      </h1>
+      <p class="mt-6 text-base sm:text-xl text-tactical-muted max-w-2xl mx-auto leading-relaxed">
+        From total grid collapse to bio-hazard containment and nuclear fallout. Master wilderness survival, tactical field medicine, and long-term food security with elite instructors.
+      </p>
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#packs" class="w-full sm:w-auto bg-tactical-gold hover:bg-tactical-amber text-black font-display font-bold uppercase tracking-wider px-8 py-4 rounded text-lg transition shadow-lg shadow-tactical-gold/10">
+          Explore Crisis Packs (Up To 35% Off)
+        </a>
+        <a href="#checklist" class="w-full sm:w-auto bg-tactical-card hover:bg-tactical-olive text-white border border-tactical-border font-display uppercase tracking-wider px-8 py-4 rounded text-lg transition">
+          Download Free 72H Checklist
+        </a>
+      </div>
+
+      <!-- STATS BAR -->
+      <div class="mt-16 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-4xl mx-auto pt-10 border-t border-tactical-border/70">
+        <div>
+          <p class="font-display text-3xl font-bold text-tactical-gold">4</p>
+          <p class="text-xs uppercase tracking-wider text-tactical-muted mt-1">Crisis Scenarios</p>
+        </div>
+        <div>
+          <p class="font-display text-3xl font-bold text-white">100%</p>
+          <p class="text-xs uppercase tracking-wider text-tactical-muted mt-1">Hands-On Simulations</p>
+        </div>
+        <div>
+          <p class="font-display text-3xl font-bold text-tactical-gold">3 Tiers</p>
+          <p class="text-xs uppercase tracking-wider text-tactical-muted mt-1">Tailored To Any Budget</p>
+        </div>
+        <div>
+          <p class="font-display text-3xl font-bold text-white">4.9/5</p>
+          <p class="text-xs uppercase tracking-wider text-tactical-muted mt-1">Graduate Readiness Score</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 CORE PILLARS -->
+  <section id="pillars" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="text-tactical-gold font-display uppercase tracking-[0.2em] text-sm">Our Core Curriculum</span>
+      <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-2">Three Pillars of Survival</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Pillar 1 -->
+      <div class="hud-corner bg-tactical-card border border-tactical-border p-8 rounded-lg">
+        <div class="w-12 h-12 rounded bg-tactical-olive border border-tactical-gold/40 flex items-center justify-center text-tactical-gold mb-6">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2a10 10 0 100 20 10 10 0 000-20zm3.5 6.5l-2 5-5 2 2-5 5-2z"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-2xl font-bold uppercase text-white">01. Wilderness Survival</h3>
+        <p class="text-tactical-muted text-sm mt-3 leading-relaxed">
+          Master off-grid shelter engineering, friction & ferro-rod firecraft, land navigation without GPS, and extreme weather thermal regulation.
+        </p>
+      </div>
+
+      <!-- Pillar 2 -->
+      <div class="hud-corner bg-tactical-card border border-tactical-border p-8 rounded-lg">
+        <div class="w-12 h-12 rounded bg-tactical-olive border border-tactical-gold/40 flex items-center justify-center text-tactical-gold mb-6">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3z"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-2xl font-bold uppercase text-white">02. Tactical Medical</h3>
+        <p class="text-tactical-muted text-sm mt-3 leading-relaxed">
+          Stop severe hemorrhage with tourniquets, treat fractures, manage field sanitation, and execute emergency triage when hospitals are offline.
+        </p>
+      </div>
+
+      <!-- Pillar 3 -->
+      <div class="hud-corner bg-tactical-card border border-tactical-border p-8 rounded-lg">
+        <div class="w-12 h-12 rounded bg-tactical-olive border border-tactical-gold/40 flex items-center justify-center text-tactical-gold mb-6">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-14c-3 0-5 2-5 5m5-1c3 0 5 2 5 5m-5-1c-3 0-5 2-5 5"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-2xl font-bold uppercase text-white">03. Food Security</h3>
+        <p class="text-tactical-muted text-sm mt-3 leading-relaxed">
+          Build multi-month calorie stockpiles, purify contaminated water sources, identify safe wild edibles, and preserve protein without refrigeration.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE PACKS & PRICING TIERS SECTION -->
+  <section id="packs" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-tactical-border bg-black/30">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-tactical-alert font-display uppercase tracking-[0.2em] text-sm font-bold">Limited Launch Sale • Save Up To $600</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-2">Select Your Crisis Scenario</h2>
+        <p class="text-tactical-muted text-sm sm:text-base mt-3">
+          Choose your apocalypse scenario below. Every pack offers 3 budget tiers—from weekend essentials to full off-grid sovereignty.
+        </p>
+      </div>
+
+      <!-- SCENARIO TABS -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 max-w-5xl mx-auto mb-12" id="pack-tabs">
+        <button onclick="selectPack('grid')" id="tab-grid" class="pack-tab active-tab text-left p-4 rounded-lg border-2 border-tactical-gold bg-tactical-olive transition">
+          <span class="text-[11px] font-mono uppercase text-tactical-gold block">PACK 01</span>
+          <span class="font-display text-lg font-bold uppercase text-white leading-tight block mt-0.5">Grid Collapse & Disaster</span>
+        </button>
+
+        <button onclick="selectPack('pandemic')" id="tab-pandemic" class="pack-tab text-left p-4 rounded-lg border border-tactical-border bg-tactical-card hover:border-tactical-gold/50 transition">
+          <span class="text-[11px] font-mono uppercase text-tactical-muted block">PACK 02</span>
+          <span class="font-display text-lg font-bold uppercase text-white leading-tight block mt-0.5">Pandemic & Bio-Hazard</span>
+        </button>
+
+        <button onclick="selectPack('nuclear')" id="tab-nuclear" class="pack-tab text-left p-4 rounded-lg border border-tactical-border bg-tactical-card hover:border-tactical-gold/50 transition">
+          <span class="text-[11px] font-mono uppercase text-tactical-muted block">PACK 03</span>
+          <span class="font-display text-lg font-bold uppercase text-white leading-tight block mt-0.5">Nuclear & CBRN Fallout</span>
+        </button>
+
+        <button onclick="selectPack('doomsday')" id="tab-doomsday" class="pack-tab text-left p-4 rounded-lg border border-tactical-border bg-tactical-card hover:border-tactical-alert/70 transition">
+          <span class="text-[11px] font-mono uppercase text-tactical-alert block">PACK 04 • ALL-IN-ONE</span>
+          <span class="font-display text-lg font-bold uppercase text-white leading-tight block mt-0.5">Total Doomsday Bundle</span>
+        </button>
+      </div>
+
+      <!-- DYNAMIC PACK HEADER -->
+      <div id="pack-header" class="max-w-4xl mx-auto text-center mb-10 p-6 rounded-lg bg-tactical-card border border-tactical-border">
+        <span id="pack-badge" class="inline-block px-3 py-1 rounded text-xs font-mono uppercase tracking-widest bg-tactical-olive text-tactical-gold mb-2">
+          PACK 01 • INFRASTRUCTURE & EXTREME WEATHER
+        </span>
+        <h3 id="pack-title" class="font-display text-2xl sm:text-4xl font-bold uppercase text-white">
+          Grid Collapse & Natural Disaster
+        </h3>
+        <p id="pack-subtitle" class="text-tactical-muted text-sm sm:text-base mt-2">
+          Total Blackout • Extreme Weather • Infrastructure Failure
+        </p>
+      </div>
+
+      <!-- 3 PRICING TIERS GRID -->
+      <div id="tiers-container" class="grid lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <!-- Populated dynamically by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE LEAD MAGNET SECTION -->
+  <section id="checklist" class="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+    <div class="hud-corner bg-gradient-to-br from-tactical-olive to-tactical-card border border-tactical-gold/50 rounded-xl p-8 sm:p-12 flex flex-col md:flex-row items-center justify-between gap-8">
+      <div class="max-w-xl">
+        <span class="bg-tactical-gold text-black text-xs font-bold uppercase px-2.5 py-1 rounded tracking-wider">Free Field Manual</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-4">
+          Get The Official 72-Hour Go-Bag Checklist
+        </h2>
+        <p class="text-tactical-muted text-sm sm:text-base mt-3 leading-relaxed">
+          Not ready for field deployment yet? Download our printable gear blueprint used by Aftermath Academy instructors—plus get an extra <strong class="text-white">15% VIP promo code</strong> in your inbox.
+        </p>
+      </div>
+      <form onsubmit="handleChecklist(event)" class="w-full md:w-80 space-y-3">
+        <input type="email" required placeholder="Enter your email address..." class="w-full px-4 py-3.5 rounded bg-tactical-bg border border-tactical-border text-white placeholder-tactical-muted focus:outline-none focus:border-tactical-gold text-sm" />
+        <button type="submit" class="w-full bg-tactical-gold hover:bg-tactical-amber text-black font-display font-bold uppercase tracking-wider py-3.5 rounded transition">
+          Send Me The Checklist
+        </button>
+        <p id="checklist-msg" class="text-xs text-tactical-gold hidden text-center font-medium">
+          ✓ Blueprint dispatched! Check your inbox for code SURVIVE15.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-tactical-border py-12 px-4 sm:px-6 lg:px-8 text-center text-tactical-muted text-xs">
+    <p class="font-display text-base text-white tracking-wider uppercase">AFTERMATH ACADEMY</p>
+    <p class="mt-1">Prepare For What Comes Next • Fictional Marketing Campaign Project</p>
+    <p class="mt-4 text-tactical-muted/60">© 2026 Aftermath Academy. All rights reserved.</p>
+  </footer>
+
+  <!-- ENROLLMENT MODAL -->
+  <div id="booking-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="hud-corner bg-tactical-card border border-tactical-gold max-w-md w-full p-6 sm:p-8 rounded-lg relative">
+      <button onclick="closeModal()" class="absolute top-4 right-4 text-tactical-muted hover:text-white text-xl font-bold">✕</button>
+      <span class="text-xs font-mono uppercase text-tactical-alert tracking-widest">Launch Discount Locked In</span>
+      <h3 id="modal-pack-name" class="font-display text-2xl font-bold uppercase text-white mt-1">Pack Title</h3>
+      <div class="mt-3 p-3 rounded bg-tactical-bg border border-tactical-border flex items-center justify-between">
+        <span id="modal-tier-name" class="font-display uppercase text-tactical-gold font-bold">Tier Name</span>
+        <div>
+          <span id="modal-old-price" class="text-xs text-tactical-muted line-through mr-2">$299</span>
+          <span id="modal-new-price" class="font-display text-2xl font-bold text-white">$199</span>
+        </div>
+      </div>
+
+      <form onsubmit="submitBooking(event)" class="mt-5 space-y-4">
+        <div>
+          <label class="block text-xs uppercase tracking-wider text-tactical-muted mb-1">Full Name</label>
+          <input type="text" required placeholder="Alex Mercer" class="w-full px-3.5 py-2.5 rounded bg-tactical-bg border border-tactical-border text-white text-sm focus:border-tactical-gold focus:outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs uppercase tracking-wider text-tactical-muted mb-1">Email Address</label>
+          <input type="email" required placeholder="alex@example.com" class="w-full px-3.5 py-2.5 rounded bg-tactical-bg border border-tactical-border text-white text-sm focus:border-tactical-gold focus:outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs uppercase tracking-wider text-tactical-muted mb-1">Preferred Training Cohort</label>
+          <select class="w-full px-3.5 py-2.5 rounded bg-tactical-bg border border-tactical-border text-white text-sm focus:border-tactical-gold focus:outline-none">
+            <option>Next Weekend Intensive (Limited Spots)</option>
+            <option>January 2027 Field Deployment</option>
+            <option>February 2027 Field Deployment</option>
+          </select>
+        </div>
+        <button type="submit" class="w-full bg-tactical-gold hover:bg-tactical-amber text-black font-display font-bold uppercase tracking-wider py-3 rounded transition">
+          Confirm Reservation
+        </button>
+      </form>
+      <div id="booking-success" class="hidden mt-4 p-4 rounded bg-tactical-olive border border-tactical-gold text-center">
+        <p class="font-display uppercase text-tactical-gold font-bold text-lg">Deployment Spot Reserved!</p>
+        <p class="text-xs text-white mt-1">Your briefing dossier and gear list have been sent to your email.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const packsData = {
+      grid: {
+        badge: "PACK 01 • INFRASTRUCTURE & EXTREME WEATHER",
+        title: "Grid Collapse & Natural Disaster",
+        subtitle: "Total Blackout • Extreme Weather • Infrastructure Failure",
+        accent: "gold",
+        tiers: [
+          {
+            num: "01",
+            name: "ESSENTIAL",
+            tag: "48H Readiness",
+            oldPrice: "$299",
+            price: "$199",
+            discount: "SAVE $100",
+            popular: false,
+            features: [
+              "1-Day Urban & Rural Blackout Workshop",
+              "Emergency Protocol & 72H Go-Bag Setup",
+              "Basic Water Filtration & Fire Starting",
+              "Printed Emergency Family Comms Plan"
+            ]
+          },
+          {
+            num: "02",
+            name: "TACTICAL",
+            tag: "Most Popular",
+            oldPrice: "$699",
+            price: "$499",
+            discount: "SAVE $200",
+            popular: true,
+            features: [
+              "3-Day Off-Grid Field Immersion",
+              "Solar & Portable Power Grid Management",
+              "Tactical Trauma & Tourniquet Certification",
+              "Night Navigation & Storm Shelter Building"
+            ]
+          },
+          {
+            num: "03",
+            name: "SOVEREIGN",
+            tag: "Full Autonomy",
+            oldPrice: "$1,399",
+            price: "$999",
+            discount: "SAVE $400",
+            popular: false,
+            features: [
+              "7-Day Full Blackout Survival Simulation",
+              "Complete Home Off-Grid Energy Audit",
+              "Advanced Wilderness Rescue & Extraction",
+              "Includes Pro 72H Tactical Backpack Kit"
+            ]
+          }
+        ]
+      },
+      pandemic: {
+        badge: "PACK 02 • BIO-SECURITY & QUARANTINE",
+        title: "Pandemic & Bio-Hazard Crisis",
+        subtitle: "Bio-Threats • Quarantine Protocols • Medical Emergencies",
+        accent: "gold",
+        tiers: [
+          {
+            num: "01",
+            name: "ESSENTIAL",
+            tag: "Home Defense",
+            oldPrice: "$349",
+            price: "$249",
+            discount: "SAVE $100",
+            popular: false,
+            features: [
+              "Home Airlock & Clean-Room Setup",
+              "Personal PPE Fitting & Mask Decontamination",
+              "Sterile Sanitation & Pathogen Control",
+              "30-Day Medical Supply Stockpile Guide"
+            ]
+          },
+          {
+            num: "02",
+            name: "TACTICAL",
+            tag: "Most Popular",
+            oldPrice: "$799",
+            price: "$549",
+            discount: "SAVE $250",
+            popular: true,
+            features: [
+              "3-Day Bio-Containment & Triage Bootcamp",
+              "CBRN Respirator & Hazmat Suit Drills",
+              "Advanced Infection Control & Wound Care",
+              "Safe Supply Run & Perimeter Protocols"
+            ]
+          },
+          {
+            num: "03",
+            name: "SOVEREIGN",
+            tag: "Full Bio-Defense",
+            oldPrice: "$1,499",
+            price: "$1,099",
+            discount: "SAVE $400",
+            popular: false,
+            features: [
+              "7-Day Simulated Outbreak Lockdown Camp",
+              "Negative-Pressure Room Engineering",
+              "Field Triage & Emergency Pharmacology",
+              "Includes Full CBRN Mask & Filter Kit"
+            ]
+          }
+        ]
+      },
+      nuclear: {
+        badge: "PACK 03 • RADIATION & FALLOUT",
+        title: "Nuclear & CBRN Fallout",
+        subtitle: "Radiation Detection • Fallout Shelter • Decontamination",
+        accent: "gold",
+        tiers: [
+          {
+            num: "01",
+            name: "ESSENTIAL",
+            tag: "First 72 Hours",
+            oldPrice: "$399",
+            price: "$299",
+            discount: "SAVE $100",
+            popular: false,
+            features: [
+              "Fallout Plume Tracking & Wind Modeling",
+              "Potassium Iodide (KI) & Radiation Basics",
+              "Emergency Basement Shielding Calculations",
+              "Personal Dosimeter Calibration Training"
+            ]
+          },
+          {
+            num: "02",
+            name: "TACTICAL",
+            tag: "Most Popular",
+            oldPrice: "$899",
+            price: "$649",
+            discount: "SAVE $250",
+            popular: true,
+            features: [
+              "3-Day Geiger Counter & Recon Field Ops",
+              "Wet & Dry Decontamination Line Execution",
+              "Sealed Air Filtration & Overpressure Basics",
+              "Safe Exit & Evacuation Corridor Planning"
+            ]
+          },
+          {
+            num: "03",
+            name: "SOVEREIGN",
+            tag: "Bunker Command",
+            oldPrice: "$1,699",
+            price: "$1,299",
+            discount: "SAVE $400",
+            popular: false,
+            features: [
+              "7-Day Underground Bunker Survival Simulation",
+              "NBC Air Scrubber & Radiation Shielding Design",
+              "Long-Term Fallout Water & Food Testing",
+              "Includes Digital Geiger Counter & Dosimeter"
+            ]
+          }
+        ]
+      },
+      doomsday: {
+        badge: "PACK 04 • COMPLETE MULTI-CRISIS MASTERY",
+        title: "Total Doomsday Bundle (All 3 Scenarios)",
+        subtitle: "Grid Collapse + Pandemic Bio-Defense + Nuclear Fallout",
+        accent: "alert",
+        tiers: [
+          {
+            num: "01",
+            name: "ESSENTIAL",
+            tag: "3-in-1 Foundations",
+            oldPrice: "$799",
+            price: "$499",
+            discount: "SAVE $300",
+            popular: false,
+            features: [
+              "All 3 Essential Modules Combined",
+              "Blackout Power + Home Quarantine + Fallout Prep",
+              "Universal 72H Multi-Threat Go-Bag Blueprint",
+              "Priority Weekend Bootcamp Scheduling"
+            ]
+          },
+          {
+            num: "02",
+            name: "TACTICAL",
+            tag: "Best Value • All-Access",
+            oldPrice: "$1,799",
+            price: "$1,199",
+            discount: "SAVE $600",
+            popular: true,
+            features: [
+              "All 3 Tactical Field Courses Combined (9 Days)",
+              "Off-Grid Survival + Bio-Triage + Geiger Recon",
+              "Full Tactical Trauma & CBRN Mask Gear Set",
+              "1-on-1 Home & Family Vulnerability Audit"
+            ]
+          },
+          {
+            num: "03",
+            name: "SOVEREIGN",
+            tag: "Apex Zero-Dependency",
+            oldPrice: "$2,999",
+            price: "$2,199",
+            discount: "SAVE $800",
+            popular: false,
+            features: [
+              "Complete 21-Day Master Survival Certification",
+              "Bunker Filtration + Off-Grid Power + Bio-Airlock",
+              "Includes Geiger Counter, CBRN Kit & Pro Pack",
+              "Lifetime Refresher Access & Private Extraction Plan"
+            ]
+          }
+        ]
+      }
+    };
+
+    function selectPack(packKey) {
+      const pack = packsData[packKey];
+      const isAlert = pack.accent === "alert";
+      const accentBorder = isAlert ? "border-tactical-alert" : "border-tactical-gold";
+      const accentText = isAlert ? "text-tactical-alert" : "text-tactical-gold";
+      const accentBg = isAlert ? "bg-tactical-alert" : "bg-tactical-gold";
+
+      // Update Tab Styles
+      document.querySelectorAll('.pack-tab').forEach(btn => {
+        btn.className = "pack-tab text-left p-4 rounded-lg border border-tactical-border bg-tactical-card hover:border-tactical-gold/50 transition";
+      });
+      const activeBtn = document.getElementById(`tab-${packKey}`);
+      activeBtn.className = `pack-tab text-left p-4 rounded-lg border-2 ${accentBorder} bg-tactical-olive transition`;
+
+      // Update Pack Header
+      document.getElementById('pack-badge').textContent = pack.badge;
+      document.getElementById('pack-badge').className = `inline-block px-3 py-1 rounded text-xs font-mono uppercase tracking-widest bg-tactical-olive ${accentText} mb-2`;
+      document.getElementById('pack-title').textContent = pack.title;
+      document.getElementById('pack-subtitle').textContent = pack.subtitle;
+
+      // Render Tiers
+      const container = document.getElementById('tiers-container');
+      container.innerHTML = pack.tiers.map(tier => `
+        <div class="relative rounded-xl bg-tactical-card ${tier.popular ? `border-2 ${accentBorder} shadow-2xl` : 'border border-tactical-border'} p-8 flex flex-col justify-between">
+          ${tier.popular ? `<div class="absolute -top-3.5 left-1/2 -translate-x-1/2 ${accentBg} text-black font-display font-bold text-xs uppercase tracking-widest px-4 py-1 rounded-full">Most Popular</div>` : ''}
+          
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="font-display text-3xl font-bold ${accentText}">${tier.num}</span>
+              <span class="text-xs font-mono uppercase px-2.5 py-1 rounded bg-tactical-alert/20 text-tactical-alert font-bold">${tier.discount}</span>
+            </div>
+            <h4 class="font-display text-2xl font-bold uppercase text-white mt-2">${tier.name}</h4>
+            <p class="text-xs uppercase tracking-wider text-tactical-muted mt-0.5">${tier.tag}</p>
+
+            <!-- PRICE WITH FAKE SALE -->
+            <div class="mt-6 pb-6 border-b border-tactical-border flex items-baseline gap-3">
+              <span class="font-display text-5xl font-bold text-white">${tier.price}</span>
+              <span class="text-lg text-tactical-muted line-through font-medium">${tier.oldPrice}</span>
+            </div>
+
+            <ul class="mt-6 space-y-3.5 text-sm text-tactical-text/90">
+              ${tier.features.map(f => `
+                <li class="flex items-start gap-2.5">
+                  <span class="${accentText} font-bold mt-0.5">✓</span>
+                  <span>${f}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+
+          <button onclick="openModal('${pack.title}', '${tier.name}', '${tier.oldPrice}', '${tier.price}')" 
+            class="mt-8 w-full ${tier.popular ? `${accentBg} text-black hover:opacity-90` : 'bg-tactical-olive text-white hover:bg-tactical-gold hover:text-black border border-tactical-border'} font-display font-bold uppercase tracking-wider py-3.5 rounded transition">
+            Select ${tier.name} Tier
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function openModal(packTitle, tierName, oldPrice, newPrice) {
+      document.getElementById('modal-pack-name').textContent = packTitle;
+      document.getElementById('modal-tier-name').textContent = `TIER: ${tierName}`;
+      document.getElementById('modal-old-price').textContent = oldPrice;
+      document.getElementById('modal-new-price').textContent = newPrice;
+      document.getElementById('booking-success').classList.add('hidden');
+      document.getElementById('booking-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('booking-modal').classList.add('hidden');
+    }
+
+    function submitBooking(e) {
+      e.preventDefault();
+      document.getElementById('booking-success').classList.remove('hidden');
+    }
+
+    function handleChecklist(e) {
+      e.preventDefault();
+      document.getElementById('checklist-msg').classList.remove('hidden');
+    }
+
+    // Live Countdown Timer for Fake Sale
+    let totalSeconds = 2 * 86400 + 14 * 3600 + 38 * 60 + 59;
+    setInterval(() => {
+      if (totalSeconds > 0) totalSeconds--;
+      const d = Math.floor(totalSeconds / 86400);
+      const h = Math.floor((totalSeconds % 86400) / 3600);
+      const m = Math.floor((totalSeconds % 3600) / 60);
+      const s = totalSeconds % 60;
+      document.getElementById('countdown').textContent = 
+        `${String(d).padStart(2, '0')}D : ${String(h).padStart(2, '0')}H : ${String(m).padStart(2, '0')}M : ${String(s).padStart(2, '0')}S`;
+    }, 1000);
+
+    // Initialize with Pack 01
+    selectPack('grid');
+  </script>
+</body>
+</html>
